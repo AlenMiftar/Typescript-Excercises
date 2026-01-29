@@ -27,3 +27,18 @@ const eatFruit = (fruit: Fruit) => {
 
 eatFruit("apple");
 eatFruit("orange");
+
+/*Exercise 3:
+ Create a type Result that can be either true OR false.
+ Write a function printResult that prints "Pass" if true, and "Fail" if false.
+ Test with both values.
+ */
+
+type Result = true | false;
+
+const printResult = (result: Result) => {
+  console.log(result);
+};
+
+printResult(true);
+printResult(false);
