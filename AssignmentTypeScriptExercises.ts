@@ -206,3 +206,14 @@ const firstItem = <T>(array: T[], value: T): T | undefined => {
 
 console.log(firstItem([1, 2, 3], 1));
 console.log(firstItem(["a", "b", "c"], "a"));
+
+/*Exercise 3:
+ Write a generic function swap<T> that takes two items and returns them in reverse order inside an array.
+ Example: swap("hello", "world") → ["world", "hello"]
+ */
+
+const swap = <T>(item1: T, item2: T): T[] => {
+  return [item1, item2].reverse();
+};
+
+console.log(swap("hello", "world"));
