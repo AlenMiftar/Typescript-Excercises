@@ -139,3 +139,21 @@ const showColor = (color: Color) => {
 };
 
 showColor(Color.Blue);
+
+/*Exercise 2:
+ Create an enum PizzaSize with values: Small, Medium, Large.
+ Write a function orderPizza that prints:
+ "You ordered a [size] pizza."
+ */
+
+enum PizzaSize {
+  Small = "Small",
+  Medium = "Medium",
+  Large = "Large",
+}
+
+const orderPizza = (size: PizzaSize) => {
+  console.log(`You ordered a ${size} pizza.`);
+};
+
+orderPizza(PizzaSize.Large);
