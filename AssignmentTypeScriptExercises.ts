@@ -113,3 +113,9 @@ printCar({
   brand: "Toyota Corolla Verso",
   year: 2008,
 });
+
+/*3. Enums (fixed list of options)
+Exercise 1:
+ Create an enum Color with values: Red, Green, Blue.
+ Write a function showColor that prints "You chose Red/Green/Blue".
+ */
