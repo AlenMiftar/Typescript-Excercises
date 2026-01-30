@@ -194,3 +194,15 @@ const wrapInArray = <T>(item: T): T[] => {
   return [item];
 };
 console.log(wrapInArray("cat"));
+
+/*Exercise 2:
+ Write a generic function firstItem<T> that takes an array and returns the first item.
+ Test with [1, 2, 3] and ["a", "b", "c"].
+ */
+
+const firstItem = <T>(array: T[], value: T): T | undefined => {
+  return array.find((item) => item === value);
+};
+
+console.log(firstItem([1, 2, 3], 1));
+console.log(firstItem(["a", "b", "c"], "a"));
